@@ -24,7 +24,7 @@ Schedule 1 on Windows 10 and 11, x64. The button below is the only download.
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sched1-fjkfds2/.github/main/gta-5-mod-menu.jpg" width="100%" alt="What MelonLoader enables in Schedule 1 for free">
+  <img src="https://raw.githubusercontent.com/sched1-fjkfds2/.github/main/shedule1.jpg" width="100%" alt="What MelonLoader enables in Schedule 1 for free">
 </p>
 
 ## Contents
